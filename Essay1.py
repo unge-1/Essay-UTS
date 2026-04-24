@@ -1,0 +1,13 @@
+print ("variabel adalah tempat untuk menyimpan data yang bisa kita gunakan kembali") 
+print ("Tipe data 1. integer adalah data yang berupa angka misalnya 2 10 dan lainnya")
+print ("Tipe data 2. float adalah angka yang harus berupa desimal jadi angka yang ada koma nya") 
+print ("Tipe data 3. String adalah data yang berupa kata atau kalimat")
+print ("Tipe data 4. boolean adalah data yang menyatakan benar atau salah yang sering disebut true or false") 
+print ("=================================================")
+mahasiswa = input("Masukan Nama Mahasiswa : ")
+umur = int(input("masukan umur anda :"))
+ipk = float(input("masukan nilai ipk anda :"))
+print (("nama anda :"),mahasiswa)
+print (("umur anda :"),umur)
+print (("nilai ipk anda :"),ipk)
+
